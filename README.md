@@ -1,5 +1,15 @@
 # Tatakai — Cambridge Battlecode 2026a
 
+Tatakai is a four-person team that built a C++ strategy bot for Cambridge Battlecode. The repository includes the team’s bot versions, experiment reports and Python tooling for testing.
+
+## Code and experiments
+
+- [Pinned source snapshot](https://github.com/lekemog/Battlecode-Tatakai/tree/03b34544c02d0e9b501183f5d1f4a60759ceec9f) — inspect the bot implementations and test tooling at a fixed revision.
+- [Benchmark results and environment](CURRENT_STATE.md) — see the recorded comparison against the baseline across 128 maps, with each bot playing both starting sides.
+- [Testing guide at that revision](https://github.com/lekemog/Battlecode-Tatakai/blob/03b34544c02d0e9b501183f5d1f4a60759ceec9f/TESTING.md) — read the test procedure alongside the SDK and engine updates in the benchmark notes.
+
+## Team coordination
+
 Our target is the UK top six. Start with [CURRENT_STATE.md](CURRENT_STATE.md), then [the strategy and team tasks](docs/UK_TOP6_PLAN.md) and [START_HERE_AGENTS.md](START_HERE_AGENTS.md).
 
 ## Current working state — checked 5 November 2026
